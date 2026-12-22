@@ -5,7 +5,7 @@
 </div>
 
 <p align="center">
-  <samp>Software Developer from Köln, DE · Angular · TypeScript · Remix · Content Creator & Investor</samp>
+  <samp>Software Developer based in Düsseldorf, DE · Angular · TypeScript · Remix </samp>
 </p>
 
 <p align="center">
